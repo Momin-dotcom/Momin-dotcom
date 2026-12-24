@@ -1,4 +1,4 @@
-# 💫 About Me:
+
 Hi there<br>I’m an AI/ML student exploring Generative AI.<br><br>I’m currently working on Generative AI projects<br>I’m looking to collaborate on open-source RAG and diffusion model projects<br>I’m looking for help with improving RAG retrieval and training diffusion models efficiently<br>I’m currently learning RAG (Retrieval-Augmented Generation) and diffusion models
 
 
